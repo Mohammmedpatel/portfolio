@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: rgb(5, 5, 92);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 80px;
+  background-color: rgb(9, 9, 23);
+}
+
+.right a {
+  text-decoration: none;
+  color: white;
+}
+
+a:hover {
+  color: red;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  list-style: none;
+  margin: 0 23px;
+}
+
+nav ul li a {
+  list-style: none;
+}
+
+.left {
+  font-size: 22px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 23px 0;
+}
+
+.hero>div {
+  width: 30%;
+}
+
+.leftsection {
+  font-size: 3rem;
+}
+
+.rightsection {
+  width: 30%;
+  margin: 50px 0;
+}
+
+.rightsection img {
+  width: 100%;
+}
+
+.second {
+  display: flex;
+  align-items: start;
+  margin: 23px 0;
+  gap: 24px;
+}
+
+.second>div {
+  font-size: 1.5rem;
+}
+
+.project div {
+  margin-top: 2%;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 1.5rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 15px;
+  position: relative;
+  background-color: #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 2px;
+}
+
+.bar1 {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  height: 15px;
+  background-color: red;
+  border-radius: 10px;
+  width: 80%;
+  display: inline-block;
+}
+
+.bar2 {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  height: 15px;
+  background-color: red;
+  border-radius: 10px;
+  width: 80%;
+  display: inline-block;
+}
+
+.bar3 {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  height: 15px;
+  background-color: red;
+  border-radius: 10px;
+  width: 50%;
+  display: inline-block;
+}
+
+.container ul {
+  list-style: none;
+}
+
+footer {
+  background-color: rgb(9, 9, 23);
+}
+
+footer h3 {
+  padding: 10px;
+  text-align: center;
+}
+
+footer p {
+  text-align: center;
+}
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero>div {
+    width: 80%;
+  }
+
+  .leftsection {
+    font-size: 2rem;
+  }
+
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  nav ul li {
+    margin: 10px;
+  }
+}
+
+/* Responive */
+@media (max-width: 600px) {
+  .leftsection {
+    font-size: 1.5rem;
+  }
+
+  .rightsection {
+    width: 100%;
+  }
+
+  .container {
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  .second {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .project div {
+    margin: 5% 2%;
+    font-size: 1rem;
+  }
+
+  nav {
+    flex-direction: column;
+    max-width: auto;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .rightsection2 p {
+    width: 90%;
+  }
+
+  .ull {
+    width: 90%;
+  }
+}
